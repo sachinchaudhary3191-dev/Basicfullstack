@@ -1,0 +1,24 @@
+.box{
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    border: 10px solid black;
+     background-color: cadetblue;
+}
+.box1{
+    background-color: gold;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    border: 20px solid black;
+    margin-left: 253px;
+}
+.box2{
+    background-color: indianred;
+    height: 200px;
+    width: 185px;
+    padding: 20px;
+    border: 10px solid black;
+    margin-left: 20px;
+   
+}

@@ -1,0 +1,36 @@
+.profile{
+    background-color: rgb(174, 239, 234);
+    height: 700px;
+    width: 300px;
+    padding: 20px;
+    border: 10px solid black;
+    margin-left: 20px;
+    border-top-width: 10px;
+    border-bottom-width:10px ;
+    display: inline-block;
+}
+img{
+    text-align: center;
+}
+.profile1{
+    background-color: rgb(174, 239, 234);
+    height: 700px;
+    width: 300px;
+    padding: 20px;
+    border: 10px solid black;
+    margin-left: 20px;
+    border-top-width: 10px;
+    border-bottom-width:10px ;
+    display: inline-block;
+}
+.profile2{
+    background-color: rgb(174, 239, 234);
+    height: 700px;
+    width: 300px;
+    padding: 20px;
+    border: 10px solid black;
+    margin-left: 20px;
+    border-top-width: 10px;
+    border-bottom-width:10px ;
+    display: inline-block;
+}

@@ -1,0 +1,36 @@
+ .profile{
+        width: 300px;
+        height: 500px;
+        margin: 45px;
+        padding: 20px;
+        background-color: aqua;
+        box-shadow: 30px black;
+        display: inline-block;
+        border: 10px solid black;
+      }
+
+      .profile1{
+        width: 300px;
+        height: 500px;
+        padding: 20px;
+         margin: 60px;
+        background-color: aqua;
+        box-shadow: 30px black;
+        display: inline-block;
+         border: 10px solid black;
+      }
+
+      .profile2{
+        width: 300px;
+        height: 500px;
+        padding: 20px;
+         margin: 70px;
+        background-color: aqua;
+        box-shadow: 30px black;
+        display: inline-block;
+         border: 10px solid black;
+      }
+      h2{
+        text-align: center;
+        background-color:burlywood;
+      }

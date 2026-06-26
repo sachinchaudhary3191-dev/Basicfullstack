@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Taste of Heaven</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    transition:background-image 1s ease-in-out;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.7);
+    min-height:100vh;
+    color:white;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:gold;
+    margin-bottom:20px;
+}
+
+.logo{
+    display:block;
+    margin:auto;
+    width:180px;
+    border:3px solid gold;
+    border-radius:50%;
+}
+
+section{
+    background:rgba(255,255,255,0.15);
+    margin:20px auto;
+    padding:20px;
+    border:2px solid gold;
+    border-radius:10px;
+    width:80%;
+}
+
+h2{
+    color:gold;
+    margin-bottom:10px;
+}
+
+p{
+    line-height:1.6;
+}
+
+ol,ul{
+    margin-left:30px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:2px solid white;
+}
+
+th{
+    background:gold;
+    color:black;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,select{
+    padding:10px;
+    margin:8px 0;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:12px;
+    background:gold;
+    color:black;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:orange;
+}
+
+</style>
+</head>
+<body>
+
+<div class="overlay">
+
+<h1>🍽 The Taste of Heaven</h1>
+
+<img src="./image.png" alt="Restaurant Logo" class="logo">
+
+<section>
+    <h2>About Restaurant</h2>
+    <p>
+        Welcome to The Taste of Heaven. We provide delicious food,
+        refreshing beverages and an unforgettable dining experience.
+        Every bite feels heavenly.
+    </p>
+</section>
+
+<section>
+    <h2>Menu</h2>
+
+    <h3>Main Course</h3>
+    <ol>
+        <li>Pav Bhaji</li>
+        <li>Veg Burger</li>
+        <li>French Fries</li>
+        <li>Red Sauce Pasta</li>
+        <li>Paties</li>
+    </ol>
+
+    <h3>Beverages</h3>
+    <ul>
+        <li>Cold Coffee</li>
+        <li>Hot Coffee</li>
+        <li>Mojito</li>
+        <li>Fresh Juice</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Opening Hours</h2>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Opening</th>
+            <th>Closing</th>
+        </tr>
+
+        <tr>
+            <td>Monday-Friday</td>
+            <td>9:00 AM</td>
+            <td>10:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Saturday</td>
+            <td>10:00 AM</td>
+            <td>11:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Sunday</td>
+            <td>11:00 AM</td>
+            <td>9:00 PM</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Reserve Your Table</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email" required>
+
+        <input type="tel" placeholder="Mobile Number" required>
+
+        <input type="date" required>
+
+        <select>
+            <option>1 Person</option>
+            <option>2 Persons</option>
+            <option>3 Persons</option>
+            <option>4 Persons</option>
+            <option>5+ Persons</option>
+        </select>
+
+        <button type="submit">Reserve Table</button>
+    </form>
+</section>
+
+</div>
+
+<script>
+
+const images = [
+    "./image.png",
+    "images (2).jpg",
+    "images (1).jpg",
+];
+
+let index = 0;
+
+function changeBackground() {
+    document.body.style.backgroundImage =
+    `url('${images[index]}')`;
+
+    index = (index + 1) % images.length;
+}
+
+changeBackground();
+
+setInterval(changeBackground, 3000);
+
+</script>
+
+</body>
+</html>
